@@ -32,7 +32,8 @@ Suggested order: the pull request, then the phone test, then the Profile real-da
 
 ## 4. Code health
 
-- [ ] Delete the template leftovers listed in `CLAUDE.md` (`themed-*`, `parallax-scroll-view`, `hello-wave`, `haptic-tab`, `external-link`, `FeedScreen.tsx`, `app/modal.tsx`) and unused packages such as `@react-navigation/*`
+- [ ] Delete the template leftovers listed in `CLAUDE.md` (`themed-*`, `parallax-scroll-view`, `hello-wave`, `external-link`, `FeedScreen.tsx`, `app/modal.tsx`); `haptic-tab` and the unused `@react-navigation/*` packages are already gone
+- [ ] Re-run `npm audit` after Expo, ESLint or Jest patch releases (24 dev-tool findings left in Nov 2026; never use `npm audit fix --force`)
 - [ ] Rename `pawfriends54` to `pawfriends` in `app.json` and `package.json` before anything is published (the URL scheme is hard to change later)
 - [ ] Screen tests with React Native Testing Library (sign-in validation, creating a post, the like button)
 - [ ] GitHub Action that runs lint, type check and tests on every pull request
